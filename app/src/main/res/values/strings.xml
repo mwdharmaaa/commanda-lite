@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Commanda Lite</string>
+    <string name="notification_channel_name">Active Terminal Session</string>
+    <string name="notification_channel_desc">Keeps isolated Antigravity CLI terminal sessions running in background</string>
+    <string name="action_exit">Exit</string>
+    <string name="action_wakelock_on">WakeLock On</string>
+    <string name="action_wakelock_off">WakeLock Off</string>
+    <string name="setup_title">Runtime Setup</string>
+    <string name="setup_subtitle">Preparing native ARM64 Bionic environment and Antigravity CLI (agy)</string>
+    <string name="setup_download_btn">Download and Install Runtime</string>
+    <string name="setup_import_bootstrap_btn">Import Bootstrap ZIP</string>
+    <string name="setup_import_agy_btn">Import agy Tarball</string>
+    <string name="launch_agy">Run agy</string>
+    <string name="new_profile">New Profile</string>
+    <string name="restart_session">Restart</string>
+    <string name="kill_session">Kill</string>
+    <string name="battery_unrestricted">Battery Settings</string>
+</resources>
